@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "31a3de96ac24590ab24458785823fa022da5b207f00878a7cf45b1a4314421ea",
-    "lastmod": "2026-11-28T06:10:50Z"
+    "sha256": "6673d5e2ee4d8713835b1492776b80f7c4c0e158f9c72fc2480d22e3803ca23c",
+    "lastmod": "2026-11-29T08:28:48Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "98ce1d64d84b5540e11cf1eb2d53a36252ea8dd9911fbd400a683462a194b0d3",
-    "lastmod": "2026-11-28T06:10:50Z"
+    "sha256": "5540cc2f20ff2bf81b3f89e8750cdce9d2aee9f3a496f143dbec5244474ccc8b",
+    "lastmod": "2026-11-29T08:28:48Z"
+  },
+  "/articles/stuk-v-dizele/": {
+    "sha256": "b17d521ddac7b9c648dbe23a308400617269a7973db6015b3d13310a71662c9f",
+    "lastmod": "2026-11-29T08:28:48Z"
   },
   "/articles/kavitatsiya-gilz-dizelya/": {
     "sha256": "7d89b59f9e857606f23a325847c613d74d25bdee0ac766d3ff181d120bff3ef2",
@@ -352,8 +356,8 @@
     "lastmod": "2026-11-18T06:07:47Z"
   },
   "/articles/korrektsii-forsunok-na-skanere/": {
-    "sha256": "edb5b643e1b2878ccadde5aa7719d76301b4e2cea1608383823360cbb593e369",
-    "lastmod": "2026-11-16T06:08:26Z"
+    "sha256": "17a29adf17472e3f3a74e59f7293b8716ad13ba8061e4a28c15554e84f92c2e9",
+    "lastmod": "2026-11-29T08:28:48Z"
   },
   "/articles/odnu-forsunku-ili-vse/": {
     "sha256": "403e9e38dcaa53fd33066c64ed60ebb9b7d005f6869bb8c8d66792db21945d3f",
