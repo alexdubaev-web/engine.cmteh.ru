@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "3b4c1e0a858c4a20db514c146ac7b88c48d833e882102fdd4f7ddca474fdf2d5",
-    "lastmod": "2026-11-30T06:08:38Z"
+    "sha256": "655218a45ad35c19f3624103aac5e849c3cc66ad2d9797154a3e847db34ee47a",
+    "lastmod": "2026-12-01T06:09:59Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "80406dbba9daf1966a3dd1edc1e65f3bc3dd51e32ec95fc35ce8c7232d8c9531",
-    "lastmod": "2026-11-30T06:08:38Z"
+    "sha256": "4749b1b1b6a5f4c527da3df2c6134842cbe13aee64d297e56b8b5c04f8ea69ec",
+    "lastmod": "2026-12-01T06:09:59Z"
+  },
+  "/articles/toplivnyy-nasos-12-ili-24-v/": {
+    "sha256": "59f6cb0b555c6e740296555b7322253bdcfd642777247af12a8dbf0ac9c14dad",
+    "lastmod": "2026-12-01T06:09:59Z"
   },
   "/articles/tnvd-dp210-fiksatsiya-vala/": {
     "sha256": "e71a345a5f4f97dbafd57484f0471c7d0e74f8c1526999df2a8da5f821734d32",
@@ -408,8 +412,8 @@
     "lastmod": "2026-11-05T09:03:38Z"
   },
   "/articles/podkachivayushchiy-nasos-i-tnvd/": {
-    "sha256": "91b5cae265dab483867661a27d9c0a099cd8feb7f9d49d6076b4bdb6d27d4ad1",
-    "lastmod": "2026-11-05T09:03:38Z"
+    "sha256": "aea375d73346b5f2a3b9a9579bfe554f8daffb11be2575addd5612ff59f5dbb6",
+    "lastmod": "2026-12-01T06:09:59Z"
   },
   "/articles/novaya-ili-vosstanovlennaya-forsunka/": {
     "sha256": "9480438e2e3ec317b98d5ef18173598e6c21f2b199c0ab508c20a86fe4c12600",
