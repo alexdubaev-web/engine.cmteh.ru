@@ -3,7 +3,6 @@
   "indexable": true,
   "generated_at": "2026-12-01T06:09:59Z",
   "urls": [
-    "https://engine.cmteh.ru/articles/podkachivayushchiy-nasos-i-tnvd/",
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
     "https://engine.cmteh.ru/category/pumps/",
@@ -92,13 +91,9 @@
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
-    "https://engine.cmteh.ru/",
-    "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/toplivnyy-nasos-12-ili-24-v/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
   ],
   "revisions": {
-    "https://engine.cmteh.ru/articles/podkachivayushchiy-nasos-i-tnvd/": "1693c091ad1f4d0dbf6641e311552044",
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
     "https://engine.cmteh.ru/category/injectors/": "8575687b9e794c448121d679ba01ae9d",
     "https://engine.cmteh.ru/category/pumps/": "02546230f9394494815fcaa4a61f74b8",
@@ -187,9 +182,6 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/": "118b600eae6443df8cfbcf819e5d791f",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
-    "https://engine.cmteh.ru/": "15442935709645cf9f8b910e43d87d88",
-    "https://engine.cmteh.ru/articles/": "149ee4ff2dfa43c2968281de5d4b5aad",
-    "https://engine.cmteh.ru/articles/toplivnyy-nasos-12-ili-24-v/": "2744a28bb1104192815a5260574816ae"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
   }
 }
