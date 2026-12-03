@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "655218a45ad35c19f3624103aac5e849c3cc66ad2d9797154a3e847db34ee47a",
-    "lastmod": "2026-12-01T06:09:59Z"
+    "sha256": "c567f6a1c745a3a147c6f4b30f1157168c8124a7d76aa7321cefc6101d44e9d8",
+    "lastmod": "2026-12-03T06:35:01Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "4749b1b1b6a5f4c527da3df2c6134842cbe13aee64d297e56b8b5c04f8ea69ec",
-    "lastmod": "2026-12-01T06:09:59Z"
+    "sha256": "a019307395ea6d232fe0b485e1d495e1dfa16a5629b8e98b2027d0ee094427fb",
+    "lastmod": "2026-12-03T06:35:01Z"
+  },
+  "/articles/datchik-davleniya-ili-rampa-v-sbore/": {
+    "sha256": "c860d4e41af73a98abce88679e7229ba80535eb7cf0f9003475f86613b464064",
+    "lastmod": "2026-12-03T06:35:01Z"
   },
   "/articles/toplivnyy-nasos-12-ili-24-v/": {
     "sha256": "59f6cb0b555c6e740296555b7322253bdcfd642777247af12a8dbf0ac9c14dad",
@@ -384,8 +388,8 @@
     "lastmod": "2026-11-21T06:04:22Z"
   },
   "/articles/klapan-rampy-ili-tnvd/": {
-    "sha256": "1b91df44c152e7a92ad9da841fba9c330a9f6902e2e77c18c9342ebc57b9e2fd",
-    "lastmod": "2026-11-20T06:09:28Z"
+    "sha256": "c3342e45ce1509ac808f14eb75b29680dfd3a9030dbabceb0f8f17faf5238057",
+    "lastmod": "2026-12-03T06:35:01Z"
   },
   "/articles/obuchenie-tnvd-posle-zameny/": {
     "sha256": "78cbe7a59772106ab7bfe51173667bf5cd7fa33cea888dd7dd69620400f75de5",
