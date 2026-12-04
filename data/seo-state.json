@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "c567f6a1c745a3a147c6f4b30f1157168c8124a7d76aa7321cefc6101d44e9d8",
-    "lastmod": "2026-12-03T06:35:01Z"
+    "sha256": "8010c3f345735c77194c28cf7269b6f124f4e31a113f2cabec8da60f59bb4a88",
+    "lastmod": "2026-12-04T06:12:19Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "a019307395ea6d232fe0b485e1d495e1dfa16a5629b8e98b2027d0ee094427fb",
-    "lastmod": "2026-12-03T06:35:01Z"
+    "sha256": "c00f760d5ee5b3720cd62bb9098f2ea55f2d9cc73b37a3d2096c7d71b071082c",
+    "lastmod": "2026-12-04T06:12:19Z"
+  },
+  "/articles/vkladyshi-std-ili-remontnyy-razmer/": {
+    "sha256": "f2adba57ff3b74a770a4f2561275ce17a9bdcfcd8858d35b098074b0663fbe13",
+    "lastmod": "2026-12-04T06:12:19Z"
   },
   "/articles/datchik-davleniya-ili-rampa-v-sbore/": {
     "sha256": "c860d4e41af73a98abce88679e7229ba80535eb7cf0f9003475f86613b464064",
@@ -352,8 +356,8 @@
     "lastmod": "2026-11-22T06:10:23Z"
   },
   "/articles/maslo-iz-sapuna-dizelya/": {
-    "sha256": "080eeb424045dec7a4464d535db152c9b4441c8437be7d1f0c1ee575d4ab8c67",
-    "lastmod": "2026-11-25T06:03:09Z"
+    "sha256": "7a4614e3832c2e07684bbd8ec9a3b1761a0b37bfb691a3f46fc9041973eed014",
+    "lastmod": "2026-12-04T06:12:19Z"
   },
   "/articles/oshibka-p0087-na-dizele/": {
     "sha256": "c5191e931327d0ce7682639145d70c2299d9bbba19ca1c25d60b94e0620c2fd6",

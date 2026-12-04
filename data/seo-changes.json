@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-03T06:35:01Z",
+  "generated_at": "2026-12-04T06:12:19Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -91,7 +91,11 @@
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
+    "https://engine.cmteh.ru/",
+    "https://engine.cmteh.ru/articles/",
+    "https://engine.cmteh.ru/articles/vkladyshi-std-ili-remontnyy-razmer/",
+    "https://engine.cmteh.ru/articles/maslo-iz-sapuna-dizelya/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -182,6 +186,10 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/": "118b600eae6443df8cfbcf819e5d791f",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
+    "https://engine.cmteh.ru/": "7f4a2155a89646fcab25a835b25da9d0",
+    "https://engine.cmteh.ru/articles/": "2a3a51c3d273470fba3d021f308e6854",
+    "https://engine.cmteh.ru/articles/vkladyshi-std-ili-remontnyy-razmer/": "f8bc72b5ad0946b6beb09c72cf026af6",
+    "https://engine.cmteh.ru/articles/maslo-iz-sapuna-dizelya/": "74a0b174ed844ccfbed1658b72e328b9"
   }
 }
