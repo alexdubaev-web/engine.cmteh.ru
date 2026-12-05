@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "8010c3f345735c77194c28cf7269b6f124f4e31a113f2cabec8da60f59bb4a88",
-    "lastmod": "2026-12-04T06:12:19Z"
+    "sha256": "ff2db7f5f7728bf936101d9320760063564b5439280f94ddecad9dfa0a6bfcc6",
+    "lastmod": "2026-12-05T06:09:47Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "c00f760d5ee5b3720cd62bb9098f2ea55f2d9cc73b37a3d2096c7d71b071082c",
-    "lastmod": "2026-12-04T06:12:19Z"
+    "sha256": "16f3beaa00d9877b89d5568f7159aa9bf4086ec03ff5c0c8fed0bc4920079361",
+    "lastmod": "2026-12-05T06:09:47Z"
+  },
+  "/articles/dizel-zapuskaetsya-tolko-s-aerozolem/": {
+    "sha256": "6983b817b5db4ab19b80d9bf49545610ef37c31500d4552374dc9c2871413220",
+    "lastmod": "2026-12-05T06:09:47Z"
   },
   "/articles/vkladyshi-std-ili-remontnyy-razmer/": {
     "sha256": "f2adba57ff3b74a770a4f2561275ce17a9bdcfcd8858d35b098074b0663fbe13",
@@ -464,8 +468,8 @@
     "lastmod": "2026-11-05T09:03:38Z"
   },
   "/articles/dizel-ploho-zavoditsya-na-holodnuyu/": {
-    "sha256": "a463d81c512ef582a9782b09fd8c241b4d00a162422694ab6de6cc8f92b9151e",
-    "lastmod": "2026-11-05T09:03:38Z"
+    "sha256": "edc9ac247a4c6b597ec8f2679cda23d9a5310339814d7728f254e8233aa62823",
+    "lastmod": "2026-12-05T06:09:47Z"
   },
   "/articles/podbor-po-artikulu/": {
     "sha256": "f204bc3506cc889165e612fdd0856f3963576bd64a24ba40c0fa0f7ab43f7b61",
