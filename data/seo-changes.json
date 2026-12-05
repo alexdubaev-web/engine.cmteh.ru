@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-04T06:12:19Z",
+  "generated_at": "2026-12-05T06:09:47Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -91,7 +91,10 @@
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
+    "https://engine.cmteh.ru/",
+    "https://engine.cmteh.ru/articles/",
+    "https://engine.cmteh.ru/articles/dizel-zapuskaetsya-tolko-s-aerozolem/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -175,13 +178,16 @@
     "https://engine.cmteh.ru/articles/nasos-forsunka-i-common-rail/": "4a2fc3dfc04145f5813d0e3acd1a0c02",
     "https://engine.cmteh.ru/articles/povtornyy-signal-voda-v-toplive/": "1c84c0c34a2a4e4aa5d2e9e93586f3d7",
     "https://engine.cmteh.ru/articles/kodirovanie-forsunok-posle-zameny/": "bb972b8d65a740179ac16c5934e6c710",
-    "https://engine.cmteh.ru/articles/dizel-ploho-zavoditsya-na-holodnuyu/": "d2995d259cc84015950338bacb4d37ec",
+    "https://engine.cmteh.ru/articles/dizel-ploho-zavoditsya-na-holodnuyu/": "24e8c02c2a7b43acb9da6163c5db18b1",
     "https://engine.cmteh.ru/articles/podbor-po-artikulu/": "995f1ddc82cf424b84a6a92e7be475b0",
     "https://engine.cmteh.ru/articles/tnvd-pered-zakazom/": "21b1c46721284252be8c5fcd5045e2c8",
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/chernyy-dym-pod-nagruzkoy/": "118b600eae6443df8cfbcf819e5d791f",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
+    "https://engine.cmteh.ru/": "1d6d64570531446c938ac9f649df2cd8",
+    "https://engine.cmteh.ru/articles/": "598ba7bc3a13446d8bcca78154bf6a10",
+    "https://engine.cmteh.ru/articles/dizel-zapuskaetsya-tolko-s-aerozolem/": "f4def86bb41f4b24952538b21286718f"
   }
 }
