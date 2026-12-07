@@ -1,6 +1,6 @@
 {
   "accepted_observed_keywords": 397,
-  "articles": 45,
+  "articles": 46,
   "brand_category_groups": 17,
   "code_record_kinds": {
     "additional_code": 41,
@@ -11,13 +11,13 @@
   "excluded_unique_keywords": 213,
   "generated_from": {
     "articles": "data/articles.py",
-    "articles_sha256": "1c9095c5f144ace8d42b557736b9eb6889b17c6117674145bcb7c4af05037ffe",
+    "articles_sha256": "5439a02f89338e68930127e963f499e0ef2fbbf1251c0b74908a185583f13e4c",
     "curated_decisions": "seo/semantic-core/curated-decisions.json",
     "curated_decisions_sha256": "7f29331a2462ee57745653051fd97f5e8fa738eb9d6321b961ab9f9e6954a263",
     "products": "data/products.json",
     "products_sha256": "31c96c9a28bf9737f35f48343cce47fbceb4bb96ea86094d3d1cece0e3bc8585",
     "seo_state": "data/seo-state.json",
-    "seo_state_sha256": "c3f31ccea7ae4a5d14ae615d9f24ac5329c76a9ca79b4c305d215184265ede19",
+    "seo_state_sha256": "78803ff619389479bfdb125340af1be092c473e3ed30717c3dd6ca952f22cff0",
     "serp_research": "seo/semantic-core/serp-research.json",
     "serp_research_sha256": "83bb5d125464fe2dbda85985668fcf1721dbcad87e7f0a6985c54ac00e991517",
     "sha256": "a668d19902bf63dc247ebb0970b6c149b9608ac9754c3d797da3e9fbc279330a",
