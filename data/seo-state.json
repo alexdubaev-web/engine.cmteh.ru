@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "d584bc15e5537e443d264f587f6497ed684a4dfbce0a095a30be0edb52d9cf64",
-    "lastmod": "2026-12-06T06:16:16Z"
+    "sha256": "cbe979330272bcb23cf87f3eba2f495267500ecfca36f89a275674ad8c2677a0",
+    "lastmod": "2026-12-07T06:13:55Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "86c3e8b2c561aad06e44610c694c4bd9eb8cbe2517569d463d9a1c57abe96004",
-    "lastmod": "2026-12-06T06:16:16Z"
+    "sha256": "44e51f4c9cb22205960546a62f379cc1276818dabe394b57fc8d0a2dcbd9b80c",
+    "lastmod": "2026-12-07T06:13:55Z"
+  },
+  "/articles/dizel-posle-dlitelnogo-prostoya/": {
+    "sha256": "5b58a0080cdcef6d445f52487c51c612efd9c4c82494abecff546c41b9d7e4c6",
+    "lastmod": "2026-12-07T06:13:55Z"
   },
   "/articles/podbor-detali-posle-zameny-dvigatelya/": {
     "sha256": "df54250523e5dd2bcac7a09d5cb14ff6d5a34bafe2f1c0b14da9875ff882684b",
@@ -348,8 +352,8 @@
     "lastmod": "2026-11-28T06:01:42Z"
   },
   "/articles/sliz-v-toplivnom-filtre-dizelya/": {
-    "sha256": "6e5e470c6fec22fa26b0b10e5fd1d8f6e7e76cebb38c6256ad31c208825a440e",
-    "lastmod": "2026-11-26T06:03:34Z"
+    "sha256": "8adf137c7fa475f2c8271fa0807b8b326aafd282eb4555759675e9bd0f08e374",
+    "lastmod": "2026-12-07T06:13:55Z"
   },
   "/articles/obkatka-dizelya-posle-kapremonta/": {
     "sha256": "2f965b0e6295f12a2a32dca42ae7e969e5ceef5b90a328d3ce8076836b5f5e5a",
