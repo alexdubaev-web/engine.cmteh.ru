@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "cbe979330272bcb23cf87f3eba2f495267500ecfca36f89a275674ad8c2677a0",
-    "lastmod": "2026-12-07T06:13:55Z"
+    "sha256": "28f7f97b4bb614318f99b7ac5728d64852104570862a10ef3f561d1fd7940b44",
+    "lastmod": "2026-12-08T06:19:18Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "44e51f4c9cb22205960546a62f379cc1276818dabe394b57fc8d0a2dcbd9b80c",
-    "lastmod": "2026-12-07T06:13:55Z"
+    "sha256": "4e9350dfcb94a30556b05014eefb801e4cb2955e9208e5915ec4f8d7b2d13a0a",
+    "lastmod": "2026-12-08T06:19:18Z"
+  },
+  "/articles/belyy-dym-dizelya/": {
+    "sha256": "8f45da042595be4a313e65cfdcbd08435cfc56a6871e552958b2ff0d12ddc012",
+    "lastmod": "2026-12-08T06:19:18Z"
   },
   "/articles/dizel-posle-dlitelnogo-prostoya/": {
     "sha256": "5b58a0080cdcef6d445f52487c51c612efd9c4c82494abecff546c41b9d7e4c6",
@@ -392,8 +396,8 @@
     "lastmod": "2026-11-15T06:09:20Z"
   },
   "/articles/chernyy-dym-pod-nagruzkoy/": {
-    "sha256": "ac0861b82b436ac8dec6e7a8bc9f11ae9895b98b14b8551b36826d1a15621bb2",
-    "lastmod": "2026-11-14T06:07:20Z"
+    "sha256": "98f28e6761d7cb1cca627f2d7f37a8743f2acbcd991326e4f70c2fa65ff11859",
+    "lastmod": "2026-12-08T06:17:28Z"
   },
   "/articles/davlenie-otkrytiya-mehanicheskoy-forsunki/": {
     "sha256": "fbc2d9b548d4b58ac5cd3c8f4827e460a26dcef6bee692349887cfde4e4c5b22",
