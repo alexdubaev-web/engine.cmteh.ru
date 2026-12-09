@@ -89,11 +89,7 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
-    "https://engine.cmteh.ru/",
-    "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/zamena-artikula-forsunki/",
-    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -182,10 +178,6 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
-    "https://engine.cmteh.ru/": "1dc5a63d9ea243b9971e31901acfcff7",
-    "https://engine.cmteh.ru/articles/": "be9aed2644ea44e9ace50786d9083390",
-    "https://engine.cmteh.ru/articles/zamena-artikula-forsunki/": "93966a68cf27443ab4e88d4f7f5d51c2",
-    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/": "89d8e1b6d27749e3a1ad2152fbb264f0"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
   }
 }
