@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "28f7f97b4bb614318f99b7ac5728d64852104570862a10ef3f561d1fd7940b44",
-    "lastmod": "2026-12-08T06:19:18Z"
+    "sha256": "b20e6161674403899a6e820923dd96e4068bfe5ba2cf5e50dec96a38023cdf8b",
+    "lastmod": "2026-12-09T06:12:30Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "4e9350dfcb94a30556b05014eefb801e4cb2955e9208e5915ec4f8d7b2d13a0a",
-    "lastmod": "2026-12-08T06:19:18Z"
+    "sha256": "bdf594591110cbdb7d35d387a1b0a86c3051107df374e84a9d5ac0bd2fd11931",
+    "lastmod": "2026-12-09T06:12:30Z"
+  },
+  "/articles/zamena-artikula-forsunki/": {
+    "sha256": "43cdaa2b7166a8dbdd0abab0a60f1bde4e3eaf3a25a1031ce71915c3f1b96309",
+    "lastmod": "2026-12-09T07:09:21Z"
   },
   "/articles/belyy-dym-dizelya/": {
     "sha256": "8f45da042595be4a313e65cfdcbd08435cfc56a6871e552958b2ff0d12ddc012",
@@ -440,8 +444,8 @@
     "lastmod": "2026-12-01T06:09:59Z"
   },
   "/articles/novaya-ili-vosstanovlennaya-forsunka/": {
-    "sha256": "9480438e2e3ec317b98d5ef18173598e6c21f2b199c0ab508c20a86fe4c12600",
-    "lastmod": "2026-11-24T06:03:45Z"
+    "sha256": "6149beeacd0f78e1f72803cd65a73a06c5ff56b94226b3a3180f00cd5d9e66dc",
+    "lastmod": "2026-12-09T06:12:30Z"
   },
   "/articles/letnee-toplivo-pered-morozami/": {
     "sha256": "4218b79dba25af831728117fe9b0d9f8bc75e1b683a7fcdb8123fe910d86b8d0",
