@@ -2,6 +2,11 @@
   "accepted_keyword_count": 397,
   "articles": [
     {
+      "slug": "zamena-artikula-forsunki",
+      "status": "published",
+      "url": "/articles/zamena-artikula-forsunki/"
+    },
+    {
       "slug": "belyy-dym-dizelya",
       "status": "published",
       "url": "/articles/belyy-dym-dizelya/"

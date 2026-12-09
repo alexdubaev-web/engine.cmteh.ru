@@ -79,6 +79,7 @@ brand:Delphi,existing_brand,/brands/delphi/,,,Delphi,,,active
 brand:Denso,existing_brand,/brands/denso/,,,Denso,,,active
 brand:John Deere,existing_brand,/brands/john-deere/,,,John Deere,,,active
 brand:VDO / Vitesco (Aumovio),existing_brand,/brands/vdo/,,,VDO / Vitesco (Aumovio),,,active
+article:zamena-artikula-forsunki,existing_article,/articles/zamena-artikula-forsunki/,,,,,,published
 article:belyy-dym-dizelya,existing_article,/articles/belyy-dym-dizelya/,,,,,,published
 article:dizel-posle-dlitelnogo-prostoya,existing_article,/articles/dizel-posle-dlitelnogo-prostoya/,,,,,,published
 article:podbor-detali-posle-zameny-dvigatelya,existing_article,/articles/podbor-detali-posle-zameny-dvigatelya/,,,,,,published
