@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "b20e6161674403899a6e820923dd96e4068bfe5ba2cf5e50dec96a38023cdf8b",
-    "lastmod": "2026-12-09T06:12:30Z"
+    "sha256": "d0b26438e4a3555ba5047867c1dc49a0285b25147ac814d06f2d2b0139c2ed95",
+    "lastmod": "2026-12-10T06:18:54Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-11-05T12:14:28Z"
   },
   "/articles/": {
-    "sha256": "bdf594591110cbdb7d35d387a1b0a86c3051107df374e84a9d5ac0bd2fd11931",
-    "lastmod": "2026-12-09T06:12:30Z"
+    "sha256": "dfe0c58a8ead264e5dd0752fa7655457949edcc62f5324546f4c0f98397172cb",
+    "lastmod": "2026-12-10T06:18:54Z"
+  },
+  "/articles/igla-i-korpus-raspylitelya/": {
+    "sha256": "36ef602771a46d337eb00f922931a1c3102f32ae6fd92e762aeafab965ac4b9f",
+    "lastmod": "2026-12-10T06:18:54Z"
   },
   "/articles/zamena-artikula-forsunki/": {
     "sha256": "43cdaa2b7166a8dbdd0abab0a60f1bde4e3eaf3a25a1031ce71915c3f1b96309",
@@ -404,8 +408,8 @@
     "lastmod": "2026-12-08T06:17:28Z"
   },
   "/articles/davlenie-otkrytiya-mehanicheskoy-forsunki/": {
-    "sha256": "fbc2d9b548d4b58ac5cd3c8f4827e460a26dcef6bee692349887cfde4e4c5b22",
-    "lastmod": "2026-11-13T06:10:26Z"
+    "sha256": "64656cea235a59cd9e16531d9c1e10060c7d8bc9e0156faaee242daee35dcfb4",
+    "lastmod": "2026-12-10T06:18:54Z"
   },
   "/articles/rastyot-uroven-masla-v-dizele/": {
     "sha256": "f8ca8095aa864bc2c2fd77dd7633e0281db6e2787d87ca383063fb1010d07b47",

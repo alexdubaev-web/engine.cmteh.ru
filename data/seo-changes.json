@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-09T07:09:21Z",
+  "generated_at": "2026-12-10T06:18:54Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -89,7 +89,11 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
+    "https://engine.cmteh.ru/",
+    "https://engine.cmteh.ru/articles/",
+    "https://engine.cmteh.ru/articles/igla-i-korpus-raspylitelya/",
+    "https://engine.cmteh.ru/articles/davlenie-otkrytiya-mehanicheskoy-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -178,6 +182,10 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
+    "https://engine.cmteh.ru/": "06ffb5aebbb54f6792e5cd1cd23e72f4",
+    "https://engine.cmteh.ru/articles/": "0e2dabeb5c4a490d8c7026b69405c903",
+    "https://engine.cmteh.ru/articles/igla-i-korpus-raspylitelya/": "1a316aa4f9194711a70e2c6aa8cd81f5",
+    "https://engine.cmteh.ru/articles/davlenie-otkrytiya-mehanicheskoy-forsunki/": "1abd98c5546040e9a9ada8d802dcabab"
   }
 }
