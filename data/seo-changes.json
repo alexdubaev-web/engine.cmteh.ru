@@ -89,9 +89,7 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
-    "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/letnee-toplivo-pered-morozami/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -180,8 +178,6 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
-    "https://engine.cmteh.ru/articles/": "94235bb33cd346ad963dae1eb92bf500",
-    "https://engine.cmteh.ru/articles/letnee-toplivo-pered-morozami/": "98f871673e0647e7a20b31578bc2b7c4"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff"
   }
 }
