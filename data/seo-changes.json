@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-13T06:05:18Z",
+  "generated_at": "2026-12-14T06:06:42Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -91,7 +91,8 @@
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
     "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/forsunka-ili-raspylitel/"
+    "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
+    "https://engine.cmteh.ru/articles/dizel-ploho-zavoditsya-na-holodnuyu/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -181,7 +182,8 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
-    "https://engine.cmteh.ru/articles/": "d74e7f340fef4fec812ec089d404631d",
-    "https://engine.cmteh.ru/articles/forsunka-ili-raspylitel/": "9a172d265ce0429faa38e909196ecba1"
+    "https://engine.cmteh.ru/articles/": "6f58ef29c11241f799d558c04cca7e90",
+    "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
+    "https://engine.cmteh.ru/articles/dizel-ploho-zavoditsya-na-holodnuyu/": "50199ecd3e5047ee8fbf6dc76fd6432d"
   }
 }
