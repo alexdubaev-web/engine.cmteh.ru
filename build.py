@@ -197,7 +197,21 @@ with pipeline_lock(ROOT):
     if text!=a.get('lead'):blocks.append('<p>'+inline_markdown(text)+'</p>')
     paragraph=[]
    if items:blocks.append('<ul>'+''.join('<li>'+inline_markdown(x)+'</li>' for x in items)+'</ul>');items=[]
-  for line in lines:
+  skip_until=0
+  for index,line in enumerate(lines):
+   if index<skip_until:continue
+   if line.startswith('|'):
+    end=index
+    while end<len(lines) and lines[end].startswith('|'):end+=1
+    rows=[row.strip().strip('|').split('|') for row in lines[index:end]]
+    columns=len(rows[0])
+    if len(rows)>=3 and columns>=2 and all(len(row)==columns for row in rows) and all(re.fullmatch(r':?-{3,}:?',cell.strip()) for cell in rows[1]):
+     flush();label=e((heading or 'Данные статьи')+': таблица')
+     header=''.join('<th scope="col">'+inline_markdown(cell.strip())+'</th>' for cell in rows[0])
+     body=''.join('<tr>'+''.join('<td>'+inline_markdown(cell.strip())+'</td>' for cell in row)+'</tr>' for row in rows[2:])
+     blocks.append(f'<div class="product-table-scroll article-table-scroll" tabindex="0" role="region" aria-label="{label}"><table class="product-spec-table article-table"><thead><tr>{header}</tr></thead><tbody>{body}</tbody></table></div>')
+     skip_until=end;continue
+    paragraph.extend(row.replace('**','') for row in lines[index:end]);skip_until=end;continue
    if line.startswith('# '):flush()
    elif line.startswith('## '):
     flush()

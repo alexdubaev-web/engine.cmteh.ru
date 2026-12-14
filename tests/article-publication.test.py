@@ -119,14 +119,23 @@ assert schema['image']['url'].endswith('/assets/cold-start.webp')
 assert article.xpath('string(//meta[@property="og:image"]/@content)').endswith('/assets/cold-start.webp')
 assert article.xpath('string(//meta[@property="article:published_time"]/@content)') == '2026-10-22'
 assert article.xpath('//time[@datetime="2026-10-22"]/text()') == ['22 октября 2026']
-assert len(article.xpath('//a[contains(@href,"perkins.com")]')) >= 2
+assert article.xpath('//a[contains(@href,"perkins.com")]')
+assert article.xpath('//a[contains(@href,"bosch-mobility.com")]')
+assert article.xpath('//a[contains(@href,"cummins.com")]')
+assert schema['dateModified'] == '2026-12-14'
 assert article.xpath('//a[starts-with(@href,"https://") and contains(@href,"delphiautoparts.com")]')
 assert 'Не ослабляйте соединения высокого давления' in article.text_content()
-diagnosis = article.xpath('//section[h2[contains(normalize-space(),"Передайте сервису исходные данные")]]')[0]
-assert [len(items.xpath('./li')) for items in diagnosis.xpath('./ul')] == [3, 2]
+table = article.xpath('//article[contains(@class,"read-content")]//table')[0]
+assert table.xpath('./thead/tr/th/@scope') == ['col'] * 3
+assert table.xpath('./thead/tr/th/text()') == ['Наблюдение', 'Что записать', 'Что обсудить с сервисом']
+assert len(table.xpath('./tbody/tr')) == 4
+assert all(len(row.xpath('./td')) == 3 for row in table.xpath('./tbody/tr'))
+assert table.getparent().get('tabindex') == '0'
 assert not article.xpath('//article[contains(@class,"read-content")]//p[normalize-space()=$lead]', lead=article.xpath('string(//p[@class="lead"])') )
-assert article.xpath('//section//h3[normalize-space()="Когда диагноз подтверждён"]')
-assert len(article.xpath('//section[@class="article-products"]//a[starts-with(@href,"/catalog/")]')) == 2
+assert not article.xpath('//section[@class="article-products"]')
+assert article.xpath('//a[@href="/category/injectors/"]')
+assert article.xpath('//a[@href="/articles/letnee-toplivo-pered-morozami/"]')
+assert article.xpath('//a[@href="/articles/dizel-zapuskaetsya-tolko-s-aerozolem/"]')
 for old_slug in ['podbor-po-artikulu', 'tnvd-pered-zakazom', 'forsunka-ili-raspylitel', 'spisok-zapchastey-dlya-zakaza']:
     assert (out / 'articles' / old_slug / 'index.html').is_file()
     assert html.fromstring((out / 'articles' / old_slug / 'index.html').read_text(encoding='utf-8')).xpath('//h1')
