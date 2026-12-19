@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-15T06:05:15Z",
+  "generated_at": "2026-12-19T06:05:38Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -84,14 +84,14 @@
     "https://engine.cmteh.ru/articles/nasos-forsunka-i-common-rail/",
     "https://engine.cmteh.ru/articles/povtornyy-signal-voda-v-toplive/",
     "https://engine.cmteh.ru/articles/kodirovanie-forsunok-posle-zameny/",
-    "https://engine.cmteh.ru/articles/podbor-po-artikulu/",
     "https://engine.cmteh.ru/articles/tnvd-pered-zakazom/",
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
-    "https://engine.cmteh.ru/articles/"
+    "https://engine.cmteh.ru/articles/",
+    "https://engine.cmteh.ru/articles/uplotneniya-pri-zamene-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -151,7 +151,7 @@
     "https://engine.cmteh.ru/catalog/28229876/": "0e368c3f62b34dc9aa87c880e1a641bf",
     "https://engine.cmteh.ru/catalog/l158pba/": "87a3cc13bdb347558d192d960e00dc3c",
     "https://engine.cmteh.ru/catalog/0445020508/": "ab7cb7f5542e4d049c8b570990cab07c",
-    "https://engine.cmteh.ru/catalog/f00rj02177/": "bcbe2b84198b4078ab9c1f8d17630b1c",
+    "https://engine.cmteh.ru/catalog/f00rj02177/": "816671d833cb45e29682253a3a3efa8d",
     "https://engine.cmteh.ru/catalog/0414701072/": "8f882f31a5da4df08484e6da948c0a43",
     "https://engine.cmteh.ru/catalog/28384974/": "877c7d0ad078483ca0a5523eab72f718",
     "https://engine.cmteh.ru/catalog/dz100218/": "25f65acc0bf84c7581b3c5a0ae3e32f4",
@@ -175,13 +175,13 @@
     "https://engine.cmteh.ru/articles/nasos-forsunka-i-common-rail/": "4a2fc3dfc04145f5813d0e3acd1a0c02",
     "https://engine.cmteh.ru/articles/povtornyy-signal-voda-v-toplive/": "1c84c0c34a2a4e4aa5d2e9e93586f3d7",
     "https://engine.cmteh.ru/articles/kodirovanie-forsunok-posle-zameny/": "bb972b8d65a740179ac16c5934e6c710",
-    "https://engine.cmteh.ru/articles/podbor-po-artikulu/": "4d3efb7b278e449d815725a1b18f62d4",
     "https://engine.cmteh.ru/articles/tnvd-pered-zakazom/": "21b1c46721284252be8c5fcd5045e2c8",
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/": "bac699d75fe04c38a7103605f1a72720"
+    "https://engine.cmteh.ru/articles/": "0ffbf1ad68424c7e8ffb1194e3bf36f4",
+    "https://engine.cmteh.ru/articles/uplotneniya-pri-zamene-forsunki/": "de2bbd560e07457b9c40dbaa3d3e3ef2"
   }
 }
