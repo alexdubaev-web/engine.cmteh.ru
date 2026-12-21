@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-20T06:07:49Z",
+  "generated_at": "2026-12-21T06:12:59Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -84,13 +84,14 @@
     "https://engine.cmteh.ru/articles/nasos-forsunka-i-common-rail/",
     "https://engine.cmteh.ru/articles/povtornyy-signal-voda-v-toplive/",
     "https://engine.cmteh.ru/articles/kodirovanie-forsunok-posle-zameny/",
-    "https://engine.cmteh.ru/articles/tnvd-pered-zakazom/",
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
-    "https://engine.cmteh.ru/articles/"
+    "https://engine.cmteh.ru/",
+    "https://engine.cmteh.ru/articles/",
+    "https://engine.cmteh.ru/articles/nomer-tsilindra-dizelya/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -174,12 +175,13 @@
     "https://engine.cmteh.ru/articles/nasos-forsunka-i-common-rail/": "4a2fc3dfc04145f5813d0e3acd1a0c02",
     "https://engine.cmteh.ru/articles/povtornyy-signal-voda-v-toplive/": "1c84c0c34a2a4e4aa5d2e9e93586f3d7",
     "https://engine.cmteh.ru/articles/kodirovanie-forsunok-posle-zameny/": "bb972b8d65a740179ac16c5934e6c710",
-    "https://engine.cmteh.ru/articles/tnvd-pered-zakazom/": "e0cdfe9a2b314c34a5e15e3f944d7640",
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "5a872bbe7e9a4cc6b4f2497d181e97ff",
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "2ca88d926dac4cf897c4d5a07b01ae8b",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/": "089bc965d38f40d4ab5c2b277f78403d"
+    "https://engine.cmteh.ru/": "d16f8d33dafc4849b7448b7b133dacfe",
+    "https://engine.cmteh.ru/articles/": "707c08ed61144097b893c4074322ced9",
+    "https://engine.cmteh.ru/articles/nomer-tsilindra-dizelya/": "756666416d7f49c597b1fa9949fdcc37"
   }
 }

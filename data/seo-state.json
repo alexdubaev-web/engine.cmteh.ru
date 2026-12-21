@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "d0b26438e4a3555ba5047867c1dc49a0285b25147ac814d06f2d2b0139c2ed95",
-    "lastmod": "2026-12-10T06:18:54Z"
+    "sha256": "16403c0d23eab68ca606182ecb5702887ff1620ba6557fa7cb7cc87abae0f24c",
+    "lastmod": "2026-12-21T06:12:59Z"
   },
   "/catalog/": {
     "sha256": "9808403bd2f318c652320923b3abce980bc5a50f2bd81a83c332fbf59ad37d16",
@@ -308,8 +308,12 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/articles/": {
-    "sha256": "8fdb553240e508a98ea2d295cef96fffebe00e240d42d731d43ec98141f3939f",
-    "lastmod": "2026-12-20T06:07:49Z"
+    "sha256": "1b10605bb4350f810b83c4b390596c7434768e116a4e5caf7366c8d98965751c",
+    "lastmod": "2026-12-21T06:12:59Z"
+  },
+  "/articles/nomer-tsilindra-dizelya/": {
+    "sha256": "c919639d2204379790b79baa56db83ec1f1c4c344db9730b9e5d35d69e05a428",
+    "lastmod": "2026-12-21T06:12:59Z"
   },
   "/articles/igla-i-korpus-raspylitelya/": {
     "sha256": "36ef602771a46d337eb00f922931a1c3102f32ae6fd92e762aeafab965ac4b9f",
@@ -456,8 +460,8 @@
     "lastmod": "2026-12-12T06:02:01Z"
   },
   "/articles/protokol-proverki-forsunki/": {
-    "sha256": "794baf57495e6e43fb75c45a101b8a1cdf3cc11ed66431168ddf841d3aff77c0",
-    "lastmod": "2026-11-14T06:07:20Z"
+    "sha256": "ca6f700fa966f37223e7e86d54e68269d035e2b1554b48e7ac31fe28129dce0c",
+    "lastmod": "2026-12-21T06:12:59Z"
   },
   "/articles/proverka-podlinnosti-forsunki-pered-pokupkoy/": {
     "sha256": "3084246125720464a0b7da540f3df64c51a24bc3cb95a419d8edb0994301c5d9",
