@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-21T06:12:59Z",
+  "generated_at": "2026-12-22T06:10:29Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -87,11 +87,9 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/",
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
-    "https://engine.cmteh.ru/",
     "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/nomer-tsilindra-dizelya/"
+    "https://engine.cmteh.ru/articles/oshibka-p0087-na-dizele/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -178,10 +176,8 @@
     "https://engine.cmteh.ru/articles/spisok-zapchastey-dlya-zakaza/": "7085071d538c4fe8ac1c2b8ccd125e74",
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
-    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "2ca88d926dac4cf897c4d5a07b01ae8b",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/": "d16f8d33dafc4849b7448b7b133dacfe",
-    "https://engine.cmteh.ru/articles/": "707c08ed61144097b893c4074322ced9",
-    "https://engine.cmteh.ru/articles/nomer-tsilindra-dizelya/": "756666416d7f49c597b1fa9949fdcc37"
+    "https://engine.cmteh.ru/articles/": "64c228890a0743089888facee9984141",
+    "https://engine.cmteh.ru/articles/oshibka-p0087-na-dizele/": "a931c1e680bb4074ad91f6d7d550a7fe"
   }
 }
