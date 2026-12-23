@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-22T06:10:29Z",
+  "generated_at": "2026-12-23T06:09:16Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -89,7 +89,7 @@
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
     "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/oshibka-p0087-na-dizele/"
+    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -177,7 +177,7 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/": "64c228890a0743089888facee9984141",
-    "https://engine.cmteh.ru/articles/oshibka-p0087-na-dizele/": "a931c1e680bb4074ad91f6d7d550a7fe"
+    "https://engine.cmteh.ru/articles/": "19a3c87eb3cc41508e37bcd43b157800",
+    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/": "703bd742f09a437bafcd1f266c5682ef"
   }
 }
