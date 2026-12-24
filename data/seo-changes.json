@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-23T06:09:16Z",
+  "generated_at": "2026-12-24T06:13:50Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -89,7 +89,7 @@
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
     "https://engine.cmteh.ru/articles/",
-    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/"
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -177,7 +177,7 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/": "19a3c87eb3cc41508e37bcd43b157800",
-    "https://engine.cmteh.ru/articles/novaya-ili-vosstanovlennaya-forsunka/": "703bd742f09a437bafcd1f266c5682ef"
+    "https://engine.cmteh.ru/articles/": "6d8f79088246454185c41bf513b0302b",
+    "https://engine.cmteh.ru/articles/protokol-proverki-forsunki/": "c180dab343754be498278a391e9ef21a"
   }
 }
