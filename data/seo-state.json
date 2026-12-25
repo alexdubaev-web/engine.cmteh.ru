@@ -56,8 +56,8 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/catalog/7206-0460/": {
-    "sha256": "8e589b3289954e69dfa3addf330fd8dc93b8a77c1ede2469b29e85dc78901030",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "0757229a40eb20bd037ad5bafd5fe01a896976f80e410bf83740a7680dc69819",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/28272472/": {
     "sha256": "d1ebd71239cca361e67292e546a8fee09d45dffacab892333a327f169578da9b",
@@ -68,8 +68,8 @@
     "lastmod": "2026-12-20T06:07:49Z"
   },
   "/catalog/re539764/": {
-    "sha256": "b983f85731012aaa610490c576ec670c976e13d659e996f32a5c300d63bdf3d2",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "4a4481dd2a8c36898f0bbcc25a216f9221bc0e8d3e77cec546986d757f9dbfa1",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/260100-4010/": {
     "sha256": "78da7b9203900abbf1cda87c5d97e83b67d29d5bbd1e174f16ece7b76ad269a0",
@@ -84,12 +84,12 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/catalog/7206-0435/": {
-    "sha256": "ea57fc67bc4b709ebfee69e5ab515c703e2e70abd619257fdbc6b2e8c78940b8",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "fb08127aabe022d0248f6cc64a846972de8f5b8bc8414074ef11fef7f40b7e11",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/28516849/": {
-    "sha256": "dbf12ee35d551470e6170cdaa1347214d6a46d19958b9832304ce172ba0a6084",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "11535a8df748f17f2af799db8ebb6367418938eb8ed13b05e0c3d0963d80730e",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/0445020208/": {
     "sha256": "d39738bb7b15268709020e517e6fca137e4476e2739579fb43f97c9cd6d245a1",
@@ -160,8 +160,8 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/catalog/0445226092/": {
-    "sha256": "ce19648756adc49d54cea635ea64bf29ce29a3a9bccaa4b499b3c9ba61d282a6",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "b0baf6137cc1f9ca497890e9a0b1de9fbe478e44c4335f3e3c6becd881bfef46",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/0445120728/": {
     "sha256": "9dcb65ba27a683e1d82bb6a493e7caf0c8f004669d98b331a6a575b8851a6b34",
@@ -184,8 +184,8 @@
     "lastmod": "2026-12-20T06:07:49Z"
   },
   "/catalog/re526588/": {
-    "sha256": "dac492d2e0f8222835a4fce26615d9a2d74d924449803fa19e72d993fd5a292e",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "74724c663166d1eb103b4bbeab26249ff1cdd97b9d41fe3dade6b627433ee16c",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/0445124036/": {
     "sha256": "a56788f03e8a4ffc6f54fbc7502290c66c87962589deaf9aa65b3acadef0f21f",
@@ -252,8 +252,8 @@
     "lastmod": "2026-12-20T06:07:49Z"
   },
   "/catalog/7210-0473/": {
-    "sha256": "ee892a12834539d4bc3303ee4c3e367b9c663b669c85647649f8505c617a0891",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "d943c618d41d18c09dc2b3802eb400be45270660c9eacb1224ac797125e8f2e5",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/8980436870/": {
     "sha256": "f18fd76bb48ecc0d2ed6d542bfb548dc78b7e6ac218da56ca6f5d8a638600e3b",
@@ -280,8 +280,8 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/catalog/dz10599/": {
-    "sha256": "5122eb94d6298efee32cbc8dcccf6e8899dd3bca1da95ddba5b20c3e64d868fe",
-    "lastmod": "2026-12-15T06:05:15Z"
+    "sha256": "0d91be4e6a09c01a0cfce94a64b648a3d8349cf7a59aa32836053cbb837563c5",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/catalog/re543262/": {
     "sha256": "6ef1eed9e4bec471787a217f03800ae5e5e70a09db7a965e3d3089e93e62d8fc",
@@ -308,8 +308,8 @@
     "lastmod": "2026-12-15T06:05:15Z"
   },
   "/articles/": {
-    "sha256": "afe96ec6b0bcbf1b0ebfc566fb7accd4608ba82e0457abeb011a5aa9648f83b7",
-    "lastmod": "2026-12-24T06:13:50Z"
+    "sha256": "b4b6fc3bcf96d385929cf1465bd880e1fe6dafa07bc276b0d216ad5c914d9000",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/articles/nomer-tsilindra-dizelya/": {
     "sha256": "c919639d2204379790b79baa56db83ec1f1c4c344db9730b9e5d35d69e05a428",
@@ -508,8 +508,8 @@
     "lastmod": "2026-12-13T06:05:18Z"
   },
   "/articles/spisok-zapchastey-dlya-zakaza/": {
-    "sha256": "6979f417fc5fc6982644602ac2e670a9be42aa76b7bc63070dc4e07fb05046cf",
-    "lastmod": "2026-11-05T09:03:38Z"
+    "sha256": "d7f2dd846d0edab51f4344babdd7618ceb800c11033de753fa5d52396457dcbd",
+    "lastmod": "2026-12-25T06:17:11Z"
   },
   "/delivery/": {
     "sha256": "e9dff8570b61869bbd10df20c9f044c98d07b3a6a120c026cbcdd89c603cb580",
