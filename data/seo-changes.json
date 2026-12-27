@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-26T06:13:00Z",
+  "generated_at": "2026-12-27T06:14:32Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -79,7 +79,7 @@
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
-    "https://engine.cmteh.ru/articles/posle-zameny-toplivnogo-filtra-dizel-ne-zavoditsya/"
+    "https://engine.cmteh.ru/articles/obuchenie-tnvd-posle-zameny/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -158,6 +158,6 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/posle-zameny-toplivnogo-filtra-dizel-ne-zavoditsya/": "31a8d95495a945d29caa934972eda27b"
+    "https://engine.cmteh.ru/articles/obuchenie-tnvd-posle-zameny/": "19dda64904674b8db331b2c178f1781f"
   }
 }
