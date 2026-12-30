@@ -57,12 +57,21 @@ valve_schema = next(node for node in valve_graph if node.get('@type') == 'Articl
 assert valve_schema['datePublished'] == '2026-10-24'
 assert valve_article.xpath('string(//meta[@property="article:published_time"]/@content)') == '2026-10-24'
 assert valve_article.xpath('string(//meta[@property="og:image"]/@content)').endswith('/assets/fuel-valves.webp')
-for domain in ['denso-am.eu', 'delphiautoparts.com', 'wypalaniedpf.pl']:
-    assert valve_article.xpath(f'//a[contains(@href,"{domain}")]')
+for source in [
+    'https://www.denso-am.eu/products/diesel-components/common-rail-suction-control-valve-scv',
+    'https://assets.denso-am.eu/production/attachments/Warranty-Check-Forms_SCV_January-2026.pdf#page=2',
+    'https://www.delphiautoparts.com/en-gb/diagnostics-test-equipment/hartridge/ydt-35/fuel-analyzer-tech-tips',
+]:
+    assert valve_article.xpath('//a[@href=$source]', source=source)
+assert valve_schema['dateModified'] == '2026-12-30'
+valve_table = valve_article.xpath('//article[contains(@class,"read-content")]//table')
+assert len(valve_table) == 1
+assert len(valve_table[0].xpath('./thead/tr/th[@scope="col"]')) == 2
+assert len(valve_table[0].xpath('./tbody/tr')) == 4
 assert valve_article.xpath('//a[@href="/catalog/9109-903/"]')
 assert valve_article.xpath('//a[@href="/catalog/dz111136/"]')
-assert valve_article.xpath('//a[@href="/articles/podbor-po-artikulu/"]')
-assert valve_article.xpath('//a[@href="/articles/tnvd-pered-zakazom/"]')
+assert valve_article.xpath('//a[@href="/articles/klapan-rampy-ili-tnvd/"]')
+assert valve_article.xpath('//a[@href="/articles/obuchenie-tnvd-posle-zameny/"]')
 for sku in ['9109-903', 'dz111136']:
     product = html.fromstring((out / 'catalog' / sku / 'index.html').read_text(encoding='utf-8'))
     assert product.xpath(f'//section[contains(@class,"product-reading")]//a[@href="{valve_url}"]')
