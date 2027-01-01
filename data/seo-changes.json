@@ -1,7 +1,7 @@
 {
   "origin": "https://engine.cmteh.ru",
   "indexable": true,
-  "generated_at": "2026-12-30T06:19:59Z",
+  "generated_at": "2026-12-31T06:11:25Z",
   "urls": [
     "https://engine.cmteh.ru/catalog/",
     "https://engine.cmteh.ru/category/injectors/",
@@ -79,7 +79,7 @@
     "https://engine.cmteh.ru/contacts/",
     "https://engine.cmteh.ru/delivery/",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/",
-    "https://engine.cmteh.ru/articles/klapan-scv-ili-imv-podbor/"
+    "https://engine.cmteh.ru/articles/proverka-elektriki-forsunki/"
   ],
   "revisions": {
     "https://engine.cmteh.ru/catalog/": "e47b07f822fb408583129369d43db353",
@@ -158,6 +158,6 @@
     "https://engine.cmteh.ru/contacts/": "7a6df3b6f68744d8b8aa9059c6d693b0",
     "https://engine.cmteh.ru/delivery/": "647292ee341e4f408a6f5995f6283d19",
     "https://engine.cmteh.ru/articles/benzin-v-dizelnom-bake/": "4860eaea596f4a87a154a92b6ffe16ff",
-    "https://engine.cmteh.ru/articles/klapan-scv-ili-imv-podbor/": "c7925fd7c12b4d28a5928950f4518c59"
+    "https://engine.cmteh.ru/articles/proverka-elektriki-forsunki/": "e39be1c19da04032aab416ce55e25236"
   }
 }
