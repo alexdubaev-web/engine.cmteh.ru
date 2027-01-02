@@ -94,10 +94,17 @@ water_schema = next(node for node in water_graph if node.get('@type') == 'Articl
 assert water_schema['datePublished'] == '2026-10-25'
 assert water_article.xpath('string(//meta[@property="article:published_time"]/@content)') == '2026-10-25'
 assert water_article.xpath('string(//meta[@property="og:image"]/@content)').endswith('/assets/water-fuel.webp')
-for domain in ['delphiautoparts.com', 'perkins.com', 'agcopartsandservice.com']:
+for domain in ['delphiautoparts.com', 'agcopartsandservice.com']:
     assert water_article.xpath(f'//a[contains(@href,"{domain}")]')
+for page in [169, 170, 425]:
+    source = f'https://s7d2.scene7.com/is/content/Caterpillar/CM20240919-44161-bdba1#page={page}'
+    assert water_article.xpath('//a[@href=$source]', source=source)
+assert water_schema['dateModified'] == '2027-01-02'
+assert not water_article.xpath('//article[contains(@class,"read-content")]//table')
+assert 'сигнал не исчезал совсем или погас и появился снова' in water_article.text_content()
+assert '97-3' in water_article.text_content()
 for href in ['/catalog/28272472/', '/catalog/0445120126/', '/category/injectors/',
-             '/articles/dizel-ploho-zavoditsya-na-holodnuyu/', '/articles/tnvd-pered-zakazom/']:
+             '/articles/sliz-v-toplivnom-filtre-dizelya/', '/articles/tnvd-pered-zakazom/']:
     assert water_article.xpath(f'//a[@href="{href}"]')
 assert html.fromstring((out / 'articles' / 'index.html').read_text(encoding='utf-8')).xpath(f'//a[@href="{water_url}"]')
 assert sitemap.xpath('//s:loc[contains(text(), $slug)]', namespaces=ns, slug=water_url)
